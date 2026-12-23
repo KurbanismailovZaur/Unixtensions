@@ -1,3 +1,7 @@
+# v2.0.2
+
+- Corrected the author name so Unity Package Manager groups Unixtensions with the other Codomaster packages.
+
 # v2.0.1
 ### Update README.md.
 

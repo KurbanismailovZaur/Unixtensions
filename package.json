@@ -1,8 +1,8 @@
 {
-  "author": "\u0421odomaster",
+  "author": "Codomaster",
   "license": "MIT",
   "name": "com.codomaster.unixtensions",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "displayName": "Unixtensions",
   "description": "The package contains a lot of extension methods for unity, which make code writing more convenient!",
   "category": "Tools",
