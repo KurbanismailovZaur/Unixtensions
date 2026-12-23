@@ -1,3 +1,8 @@
+# v2.0.3
+
+- Added [English](https://mashabela.notion.site/Unixtensions-English-43fb35befbee81cf9b90d6f9c08eb8f4) and [Russian](https://mashabela.notion.site/Unixtensions-43fb35befbee81fc87e2dc39e9e117f3) API guides to the README.
+- Linked the documentation and changelog in Unity Package Manager. The runtime API is unchanged.
+
 # v2.0.2
 
 - Corrected the author name so Unity Package Manager groups Unixtensions with the other Codomaster packages.

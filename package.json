@@ -2,12 +2,12 @@
   "author": "Codomaster",
   "license": "MIT",
   "name": "com.codomaster.unixtensions",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "displayName": "Unixtensions",
   "description": "The package contains a lot of extension methods for unity, which make code writing more convenient!",
   "category": "Tools",
-  "documentationUrl": "",
-  "changelogUrl": "",
+  "documentationUrl": "https://mashabela.notion.site/2-0-3-43fb35befbee818dadaffd2be8827fcb",
+  "changelogUrl": "https://github.com/KurbanismailovZaur/Unixtensions/blob/v2.0.3/CHANGELOG.md",
   "unity": "6000.0",
   "unityRelease": "0f1"
 }

@@ -1,6 +1,28 @@
-Unixtensions is a package that contains many extension methods for popular classes in Unity that you can use to write more expressive and concise code.
+# Unixtensions
 
-Add these imports to your script:
+Unixtensions adds extension methods for Unity scene objects, vectors, colors, UI and collections. Change a single coordinate, edit a color channel or pick a weighted random item with one call.
+
+## Documentation
+
+[English](https://mashabela.notion.site/Unixtensions-English-43fb35befbee81cf9b90d6f9c08eb8f4) · [Русский](https://mashabela.notion.site/Unixtensions-43fb35befbee81fc87e2dc39e9e117f3)
+
+Both Notion guides cover every extension method and overload, with C# examples and notes on return values and edge cases.
+
+## Installation
+
+Use Unity 6 or later with Unity UI (`com.unity.ugui`) installed. From the project root, run the [OpenUPM](https://openupm.com/packages/com.codomaster.unixtensions/) CLI command below.
+
+```sh
+openupm add com.codomaster.unixtensions@2.0.3
+```
+
+For a Git installation, choose **Install package from git URL** in Package Manager and enter `https://github.com/KurbanismailovZaur/Unixtensions.git#v2.0.3`.
+
+## Quick start
+
+If your script uses an assembly definition, add a reference to `Unixtensions` in the `.asmdef` file.
+
+Add these imports to your script.
 
 ```csharp
 using System.Collections.Generic;
@@ -8,7 +30,7 @@ using UnityEngine;
 using Unixtensions;
 ```
 
-Use the following examples inside a `MonoBehaviour` method, where `transform` refers to the current object:
+Use the following examples inside a `MonoBehaviour` method, where `transform` refers to the current object.
 
 ```csharp
 // Set the world-space X position.
@@ -66,7 +88,9 @@ var x = 0.25f;
 var remapped = x.Remap(0f, 1f, 0f, 2f); // 0.5
 ```
 
-Random selection, shuffling, and `MinBy`/`MaxBy` work on `IList<T>`, including arrays and `List<T>`. Use a resizable list for methods that remove elements:
+## Collections
+
+Random selection, shuffling, and `MinBy`/`MaxBy` work on `IList<T>`, including arrays and `List<T>`. Use a resizable list for methods that remove elements.
 
 ```csharp
 var numbers = new List<int> { 4, -7, 12, 1, 0 };
@@ -101,5 +125,3 @@ var poppedElements = numbers.PopRandoms(2);
 // Remove all remaining elements from index 1 onward.
 numbers.RemoveFrom(1);
 ```
-
-And many other extensions! Read more on the <a href="https://github.com/KurbanismailovZaur/Extensions/wiki">wiki page</a>
